@@ -8,7 +8,7 @@ tools = McpToolset(
     connection_params=StreamableHTTPConnectionParams(
         url="http://localhost:5002/mcp", timeout=600.0
     ),
-    # Select only the tools neededs
+    # Select only the tools needed
     tool_filter=[
         "create_order"
     ]

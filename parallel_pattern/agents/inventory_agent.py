@@ -8,7 +8,7 @@ tools = McpToolset(
     connection_params=StreamableHTTPConnectionParams(
         url="http://localhost:5001/mcp", timeout=600.0
     ),
-    # Select only the tools neededs
+    # Select only the tools needed
     tool_filter=[
         "update_product_quantity_available"
     ]

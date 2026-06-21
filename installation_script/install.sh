@@ -22,3 +22,4 @@ sudo apt-get install docker-compose-plugin
 sudo docker compose version
 
 # Create Firewall Rules 
+gcloud compute firewall-rules create adk-web-port --allow tcp 8000
