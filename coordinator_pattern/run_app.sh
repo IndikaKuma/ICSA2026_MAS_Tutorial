@@ -11,4 +11,4 @@ fi
 
 pip install -r requirements.txt
 
-adk web --port 8000 .
+adk web --port 8000 --host 0.0.0.0 .
